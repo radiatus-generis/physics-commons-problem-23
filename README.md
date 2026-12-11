@@ -1,6 +1,6 @@
 # Problem 23 — Kissing numbers in dimensions 5–11 (L1, score 27.3064)
 
-Contributor: Demetrio Belenky | Independent researcher | | radiatus-generis | solver
+Contributor: Demetrio Belenky | Independent researcher | radiatus-generis | solver
 
 ## Verified result (official `tests/check.py`, 0.4 s)
 `{"valid": true, "level": "A", "milestone": "L1", "score": 27.3064}` — 6/6 dimensions valid, exact arithmetic.
